@@ -1,0 +1,54 @@
+Person_ID,Full_Name,Age,Gender,City,State,Education,Occupation,Monthly_Income_INR,Experience_Years
+001,Aarav Sharma,24.0,Male,Pune,Maharashtra,Bachelor's,Software Developer,42000.0,2.0
+2,Ananya Patel,27.0,female,Ahmedabad,Gujarat,Master's,Data Analyst,58000.0,4.0
+3,Rohan Verma,31.0,Male,  indore,Madhya Pradesh,Bachelor's,Accountant,46000.0,7.0
+4,Isha Deshmukh,,Female,Nagpur,Maharashtra,Bachelor's,UI Designer,35000.0,1.0
+5,Vivaan Singh,29.0,Male,Jaipur,Rajasthan,masters,Marketing Manager,72000.0,6.0
+6,Meera Joshi,26.0,Female,Mumbai,Maharashtra,Bachelor's,HR executive,39000.0,3.0
+7,Aditya Nair,205.0,Male,Bengaluru,Karnataka,,Project Manager,85000.0,8.0
+8,Sana Khan,25.0,Female,HYDERABAD ,Telangana,Bachelor's,Business Analyst,51000.0,2.0
+ID-9,Arjun Gupta,28.0,Male,,Delhi,Bachelor's,Sales Executive,44000.0,5.0
+10,Kavya Iyer,30.0,FEMALE ,Chennai,Tamil Nadu,Master's,Data Scientist,92000.0,6.0
+11,Rahul Pawar,22.0,Male,Nashik,Maharashtra,Diploma,Technician,,1.0
+12,Priya Reddy,27.0,Female,Vijayawada,Andhra Pradesh,Bachelors ,Teacher,34000.0,4.0
+13,  Priya   Reddy ,35.0,Male,Surat,Gujarat,Master's,Operations Manager,78000.0,
+14,Aditi Kulkarni,24.0,Female,Kolhapur,Maharashtra,Bachelor's,graphic designer ,32000.0,2.0
+15,Dev Malhotra,33.0,Male, gurugram ,Haryana,Master's,Finance Analyst,81000.0,9.0
+16,Nisha Thomas,29.0,Female,Kochi,Kerala,Bachelor's,Nurse,41000.0,6.0
+17,Ishaan Roy,,Male,Kolkata,West Bengal,Bachelor's,Content Writer,36000.0,3.0
+18,Pooja Chavan,31.0, Female,Aurangabad,Maharashtra,Master's,Lecturer,52000.0,8.0
+19,Manav Shah,-4.0,Male,Vadodara,Gujarat,Bachelor's,Customer Support,28000.0,1.0
+20,Riya Das,28.0,Female,Bhubaneswar,Odisha, master degree,Research Associate,49000.0,5.0
+21,Siddharth Rao,34.0,Male,Mysuru,Karnataka,Bachelor's,Civil Engineer,,10.0
+22,Tanya Jain,25.0,Female,BHOPAL,Madhya Pradesh,Bachelor's,Digital Marketer,38000.0,2.0
+23,Kunal Sethi,30.0,Male,Chandigarh,Chandigarh,Master's,Product Mgr,95000.0,7.0
+24,Neha Patil,27.0,Female,Amravati,Maharashtra,Bachelor's,Bank Officer,-12000.0,4.0
+25,Yash Thakur,21.0,Male,,Rajasthan,Diploma,Electrician,24000.0,1.0
+26,Simran Kaur,32.0,MALE,Ludhiana,Punjab,Master's,Pharmacist,61000.0,9.0
+27,Omkar Jadhav,26.0,Male,Akola,Maharashtra,DIPLOMA,Python Developer,47000.0,3.0
+28,Fatima Ali,29.0,Female,Lucknow,Uttar Pradesh,Bachelor's,Architect,56000.0,
+29,Nikhil Bose,36.0,Male,guwahati  ,Assam,Master's,Consultant,88000.0,12.0
+30,Sneha More,,Female,Solapur,Maharashtra,Bachelor's,Lab Technician,30000.0,2.0
+31,Harsh Vora,28.0,Male,Rajkot,Gujarat,,Web Developer,49000.0,4.0
+32,Diya Menon,22.0,Female,Thiruvananthapuram,Kerala,Bachelor's,web dev,29000.0,1.0
+33,Mitali Ghosh  ,31.0,Male,Raipur,Chhattisgarh,Master's,Supply Chain Analyst,64000.0,8.0
+34,Mitali Ghosh,26.0,f,Siliguri,West Bengal,Bachelor's,School Teacher,33000.0,3.0
+35,Ayaan Sheikh,27.0,Male,Nanded,Maharashtra,Bachelor's,Network Engineer,45000.0,45.0
+36,Shreya Pillai,33.0,Female,NANDED,Tamil Nadu,Master's,Pharmacist,59000.0,10.0
+37,Atharv Bansal,25.0,Male,Noida,Uttar Pradesh,Bachelor's,QA Engineer,50000.0,2.0
+38,Zoya Mirza,30.0,Female,Srinagar,Jammu and Kashmir,Master's,Journalist,,7.0
+39,Sameer Kulkarni,29.0,Male,Thane,Maharashtra,bachelor,Network Administrator,57000.0,6.0
+40,Lavina Fernandes,28.0,Female,Panaji,Goa,Bachelor's,Hotel Manager,not available,5.0
+41,Parth Trivedi,37.0,Male,Gandhinagar,Gujarat,Master's,Business Consultant,99000.0,13.0
+42,Anjali Soni,23.0,M,Jabalpur,Madhya Pradesh,Bachelor's,Frontend Developer,37000.0,1.0
+43,Dhruv Kapoor,34.0,Male, jabalpur,Uttarakhand,Master's,Mechanical Engineer,70000.0,10.0
+44,Mansi Wagh,25.0,Female,Jalgaon,Maharashtra,Bachelor's,Data Entry Operator,27000.0,
+45,Rehan Qureshi,32.0,Male,Meerut,Uttar Pradesh,Bachelor's,Logistics coord.,52000.0,8.0
+46,Pallavi Naidu,27.0,Female,Visakhapatnam,Andhra Pradesh,Master's,Financial Analyst,62000.0,5.0
+47,Saurabh Mishra,29.0,Male,Prayagraj,Uttar Pradesh,,System Administrator,55000.0,6.0
+48,Esha Banerjee,24.0,Female,Durgapur,West Bengal,Bachelor's,Business Development Executive,34000.0,2.0
+49,Tejas Gawande,26.0,Male,Yavatmal,Maharashtra,Diploma,IT Support Engineer,,3.0
+50,Ayesha Siddiqui,31.0,Female,Mumbai,Maharashtra,Master's,UX Researcher,68000.0,8.0
+5,Vivaan Singh,29.0,Male,Jaipur,Rajasthan,masters,Marketing Manager,72000.0,6.0
+17,Ishaan Roy,,Male,Kolkata,West Bengal,Bachelor's,Content Writer,36000.0,3.0
+30,Sneha More,,Female,Solapur,Maharashtra,Bachelor's,Lab Technician,30000.0,2.0

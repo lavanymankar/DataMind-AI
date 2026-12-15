@@ -1,0 +1,244 @@
+transaction_id,order_date,region,acquisition_channel,product_tier,marketing_spend,discount_pct,support_tickets,revenue
+TXN-1000,2025-01-01,APAC,Outbound,Growth Pro,4545.48,3.52,1,18689.42
+TXN-1001,2025-01-03,Europe,Partner,Enterprise Suite,3929.66,26.66,1,22369.1
+TXN-1002,2025-01-05,APAC,Organic,Growth Pro,5247.26,13.5,3,18531.77
+TXN-1003,2025-01-07,APAC,Paid Search,Enterprise Suite,1723.04,26.69,4,14037.09
+TXN-1004,2025-01-09,North America,Paid Search,Enterprise Suite,3290.62,4.58,3,24491.06
+TXN-1005,2025-01-11,LATAM,Outbound,Growth Pro,3339.34,15.52,0,68500.0
+TXN-1006,2025-01-13,APAC,Paid Search,Growth Pro,1647.61,5.82,3,10773.11
+TXN-1007,2025-01-15,APAC,Paid Search,Enterprise Suite,3140.0,7.09,4,19718.37
+TXN-1008,2025-01-17,North America,Paid Search,Growth Pro,3193.33,0.84,2,19433.25
+TXN-1009,2025-01-19,Europe,Paid Search,Growth Pro,3978.78,3.33,2,19997.4
+TXN-1010,2025-01-21,North America,Partner,Growth Pro,5424.26,25.67,2,20199.64
+TXN-1011,2025-01-23,LATAM,Outbound,Growth Pro,3930.43,9.0,2,14811.14
+TXN-1012,2025-01-25,Europe,Paid Search,Growth Pro,,17.03,1,15616.39
+TXN-1013,2025-01-27,APAC,Organic,Enterprise Suite,4137.35,13.02,3,21703.13
+TXN-1014,2025-01-29,Europe,Organic,Starter Cloud,5354.09,11.21,3,15533.57
+TXN-1015,2025-01-31,North America,Partner,Growth Pro,3126.45,14.89,2,15201.09
+TXN-1016,2025-02-02,Europe,Outbound,Growth Pro,3198.37,5.24,5,17641.36
+TXN-1017,2025-02-04,North America,Organic,Growth Pro,4814.4,27.68,5,17755.3
+TXN-1018,2025-02-06,APAC,Organic,Growth Pro,3956.31,22.91,5,14167.74
+TXN-1019,2025-02-08,,Paid Search,Growth Pro,4912.23,20.77,2,19700.62
+TXN-1020,2025-02-10,APAC,Organic,Growth Pro,4184.99,13.13,1,20505.35
+TXN-1021,2025-02-12,North America,Outbound,Starter Cloud,4971.83,4.28,4,15488.01
+TXN-1022,2025-02-14,LATAM,Paid Search,Starter Cloud,3061.41,25.78,5,4063.4
+TXN-1023,2025-02-16,LATAM,Organic,Growth Pro,4186.71,9.56,4,14912.51
+TXN-1024,2025-02-18,APAC,Outbound,Growth Pro,3968.24,1.4,2,17496.23
+TXN-1025,2025-02-20,north america ,Organic,Starter Cloud,2862.52,9.59,3,10495.36
+TXN-1026,2025-02-22,Europe,Organic,Enterprise Suite,2480.17,22.24,6,16646.32
+TXN-1027,2025-02-24,North America,Organic,Starter Cloud,4954.32,17.44,2,14177.64
+TXN-1028,2025-02-26,North America,Organic,Growth Pro,3813.95,21.02,2,17221.08
+TXN-1029,2025-02-28,APAC,Organic,Enterprise Suite,3075.49,22.22,0,19321.08
+TXN-1030,2025-03-02,APAC,Organic,Enterprise Suite,4094.2,5.93,2,24735.72
+TXN-1031,2025-03-04,LATAM,Organic,Starter Cloud,5440.82,25.87,4,11572.72
+TXN-1032,2025-03-06,North America,Organic,Enterprise Suite,1691.19,12.26,5,19352.36
+TXN-1033,2025-03-08,North America,Paid Search,Enterprise Suite,2553.7,17.89,3,19821.23
+TXN-1034,2025-03-10,Europe,Partner,Enterprise Suite,3184.82,0.06,6,25456.67
+TXN-1035,2025-03-12,North America,Paid Search,Enterprise Suite,5807.3,27.81,2,26794.11
+TXN-1036,2025-03-14,North America,Paid Search,Enterprise Suite,4510.85,7.87,5,23996.68
+TXN-1037,2025-03-16,Europe,Paid Search,Growth Pro,5044.05,1.74,3,20612.69
+TXN-1038,2025-03-18,North America,Outbound,Enterprise Suite,2945.82,12.83,2,20403.42
+TXN-1039,2025-03-20,Europe,Outbound,Starter Cloud,2968.51,3.61,3,11898.79
+TXN-1040,2025-03-22,Europe,Organic,Starter Cloud,4692.6,4.27,3,15745.68
+TXN-1041,2025-03-24,APAC,Organic,Growth Pro,4264.1,17.7,3,15247.99
+TXN-1042,2025-03-26,APAC,Organic,Enterprise Suite,4803.61,11.0,2,27311.41
+TXN-1043,2025-03-28,North America,Organic,Growth Pro,3993.56,25.81,4,16359.07
+TXN-1044,2025-03-30,APAC,Paid Search,Enterprise Suite,4505.96,8.94,5,72100.0
+TXN-1045,2025-04-01,APAC,Paid Search,Growth Pro,4373.93,20.33,3,14456.87
+TXN-1046,2025-04-03,North America,Organic,Starter Cloud,5055.54,12.91,3,15221.28
+TXN-1047,2025-04-05,North America,Paid Search,Starter Cloud,5087.71,18.48,3,15483.73
+TXN-1048,2025-04-07,APAC,Paid Search,Starter Cloud,2418.14,16.79,4,6840.77
+TXN-1049,2025-04-09,North America,Organic,Enterprise Suite,1728.0,13.24,2,17264.43
+TXN-1050,2025-04-11,North America,Outbound,Growth Pro,5301.92,26.6,3,18793.91
+TXN-1051,2025-04-13,North America,Organic,Growth Pro,5506.5,9.6,6,21789.24
+TXN-1052,2025-04-15,APAC,Outbound,Growth Pro,3077.31,4.96,4,14804.48
+TXN-1053,2025-04-17,Europe,Organic,Growth Pro,2154.18,18.99,6,9666.51
+TXN-1054,2025-04-19,APAC,Outbound,Enterprise Suite,4308.94,23.69,1,20973.25
+TXN-1055,2025-04-21,APAC,Outbound,Enterprise Suite,5223.92,1.13,2,27571.03
+TXN-1056,2025-04-23,Europe,Outbound,Growth Pro,6177.35,12.59,2,22902.56
+TXN-1057,2025-04-25,Europe,Outbound,Enterprise Suite,,24.99,1,24300.74
+TXN-1058,2025-04-27,North America,Partner,Enterprise Suite,3791.11,20.99,5,23307.72
+TXN-1059,2025-04-29,North America,Paid Search,Starter Cloud,3217.56,27.77,1,9472.5
+TXN-1060,2025-05-01,Europe,Partner,Starter Cloud,4212.6,14.88,1,12815.72
+TXN-1061,2025-05-03,Europe,Organic,Growth Pro,3870.81,18.48,4,16023.95
+TXN-1062,2025-05-05,Europe,Paid Search,Starter Cloud,3083.43,8.47,5,11324.04
+TXN-1063,2025-05-07,EUROPE,Paid Search,Starter Cloud,6453.63,26.53,3,14266.79
+TXN-1064,2025-05-09,Europe,Outbound,Enterprise Suite,6163.69,10.26,3,30032.41
+TXN-1065,2025-05-11,Europe,Paid Search,Growth Pro,5449.65,20.68,4,20045.79
+TXN-1066,2025-05-13,Europe,Paid Search,Growth Pro,3187.06,11.29,2,17414.27
+TXN-1067,2025-05-15,North America,Paid Search,Enterprise Suite,5140.52,15.73,2,29342.36
+TXN-1068,2025-05-17,North America,Organic,Starter Cloud,4903.59,20.15,5,12999.67
+TXN-1069,2025-05-19,Europe,Organic,Growth Pro,4686.8,14.25,1,19237.47
+TXN-1070,2025-05-21,North America,Paid Search,Growth Pro,5574.63,25.4,2,20226.95
+TXN-1071,2025-05-23,Europe,Paid Search,Enterprise Suite,4898.91,11.74,4,25329.01
+TXN-1072,2025-05-25,APAC,Organic,Enterprise Suite,5014.02,18.12,7,21672.1
+TXN-1073,2025-05-27,North America,Paid Search,Starter Cloud,4900.6,9.59,6,13937.39
+TXN-1074,2025-05-29,North America,Paid Search,Enterprise Suite,4574.87,11.43,4,26139.51
+TXN-1075,2025-05-31,North America,Paid Search,Enterprise Suite,2238.03,12.32,4,19328.17
+TXN-1076,2025-06-02,North America,Paid Search,Enterprise Suite,4291.98,3.52,2,27594.66
+TXN-1077,2025-06-04,Europe,Partner,Growth Pro,3588.19,2.57,2,17530.83
+TXN-1078,2025-06-06,Europe,Organic,Growth Pro,2792.17,18.69,4,11550.58
+TXN-1079,2025-06-08,APAC,Outbound,Growth Pro,6050.0,18.35,2,20573.8
+TXN-1080,2025-06-10,Europe,Outbound,Enterprise Suite,6101.89,18.56,1,28178.97
+TXN-1081,2025-06-12,Europe,Paid Search,Enterprise Suite,5695.14,0.55,2,30818.32
+TXN-1082,2025-06-14,APAC,Paid Search,Starter Cloud,4480.73,9.14,6,15019.57
+TXN-1083,2025-06-16,North America,Paid Search,Growth Pro,5685.69,5.54,2,24586.05
+TXN-1084,2025-06-18,,Outbound,Growth Pro,4213.26,21.79,3,17894.15
+TXN-1085,2025-06-20,North America,Partner,Growth Pro,4423.08,24.1,1,16723.76
+TXN-1086,2025-06-22,APAC,Outbound,Starter Cloud,2997.18,6.91,3,8676.61
+TXN-1087,2025-06-24,Europe,Paid Search,Enterprise Suite,4636.69,18.7,10,23474.49
+TXN-1088,2025-06-26,North America,Paid Search,Growth Pro,4266.42,3.62,1,20423.03
+TXN-1089,2025-06-28,Europe,Organic,Growth Pro,2767.08,7.7,4,13644.45
+TXN-1090,2025-06-30,North America,Partner,Enterprise Suite,4143.68,3.88,2,27020.28
+TXN-1091,2025-07-02,APAC,Organic,Starter Cloud,4112.3,7.94,7,11312.95
+TXN-1092,2025-07-04,Europe,Partner,Growth Pro,6177.32,18.89,4,19872.96
+TXN-1093,2025-07-06,North America,Outbound,Starter Cloud,5183.63,25.49,1,14611.82
+TXN-1094,2025-07-08,North America,Organic,Starter Cloud,4212.59,5.67,2,17568.05
+TXN-1095,2025-07-10,Europe,Paid Search,Growth Pro,4473.67,15.18,3,16925.75
+TXN-1096,2025-07-12,North America,Organic,Starter Cloud,4248.63,19.64,3,11532.91
+TXN-1097,2025-07-14,North America,Partner,Growth Pro,3976.79,26.68,3,16945.87
+TXN-1098,2025-07-16,North America,Organic,Starter Cloud,,17.08,4,10987.63
+TXN-1099,2025-07-18,LATAM,Outbound,Enterprise Suite,4033.84,7.14,4,21199.43
+TXN-1100,2025-07-20,LATAM,Organic,Growth Pro,3379.29,17.51,0,11584.16
+TXN-1101,2025-07-22,APAC,Outbound,Growth Pro,2824.65,8.97,2,13440.61
+TXN-1102,2025-07-24,North America,Outbound,Enterprise Suite,4762.34,27.33,3,23710.98
+TXN-1103,2025-07-26,LATAM,Paid Search,Growth Pro,4630.39,11.19,3,18125.47
+TXN-1104,2025-07-28,APAC,Partner,Starter Cloud,2234.62,19.19,2,5132.72
+TXN-1105,2025-07-30,APAC,Partner,Growth Pro,4065.05,0.65,7,17191.12
+TXN-1106,2025-08-01,Europe,Outbound,Enterprise Suite,5295.27,11.2,3,27630.5
+TXN-1107,2025-08-03,North America,Organic,Enterprise Suite,5365.15,24.5,1,23543.26
+TXN-1108,2025-08-05,North America,Paid Search,Enterprise Suite,5328.42,17.09,5,27682.34
+TXN-1109,2025-08-07,LATAM,Organic,Enterprise Suite,4242.8,12.43,2,20662.01
+TXN-1110,2025-08-09,Europe,Paid Search,Starter Cloud,18500.0,26.21,4,8388.29
+TXN-1111,2025-08-11,North America,Organic,Growth Pro,3007.93,23.91,0,15271.86
+TXN-1112,2025-08-13,North America,Paid Search,Enterprise Suite,4579.07,9.02,3,28117.07
+TXN-1113,2025-08-15,Europe,Paid Search,Growth Pro,4617.21,15.25,4,18565.41
+TXN-1114,2025-08-17,North America,Paid Search,Enterprise Suite,5616.06,13.72,4,25239.94
+TXN-1115,2025-08-19,APAC,Paid Search,Enterprise Suite,5409.98,17.7,9,21898.89
+TXN-1116,2025-08-21,APAC,Partner,Growth Pro,4054.55,9.36,1,17699.29
+TXN-1117,2025-08-23,APAC,Partner,Growth Pro,2831.37,6.84,6,13242.15
+TXN-1118,2025-08-25,Europe,Paid Search,Starter Cloud,3848.98,25.55,4,10075.28
+TXN-1119,2025-08-27,Europe,Paid Search,Growth Pro,4438.95,25.87,8,15125.72
+TXN-1120,2025-08-29,Europe,Outbound,Growth Pro,3977.71,23.61,4,15510.16
+TXN-1121,2025-08-31,Europe,Organic,Starter Cloud,3564.32,27.39,6,7573.18
+TXN-1122,2025-09-02,North America,Organic,Starter Cloud,4478.17,20.86,1,11948.66
+TXN-1123,2025-09-04,Europe,Organic,Growth Pro,3645.65,21.41,4,13854.94
+TXN-1124,2025-09-06,North America,Partner,Starter Cloud,3509.13,21.35,2,11924.57
+TXN-1125,2025-09-08,Europe,Paid Search,Starter Cloud,4542.6,13.46,2,12796.87
+TXN-1126,2025-09-10,North America,Partner,Starter Cloud,3757.81,12.78,5,13447.94
+TXN-1127,2025-09-12,North America,Partner,Enterprise Suite,4468.51,6.73,3,28076.5
+TXN-1128,2025-09-14,North America,Paid Search,Growth Pro,4500.52,18.05,0,19823.06
+TXN-1129,2025-09-16,Europe,Outbound,Growth Pro,2946.63,8.1,6,10936.19
+TXN-1130,2025-09-18,North America,Partner,Growth Pro,3670.63,7.22,4,16924.28
+TXN-1131,2025-09-20,LATAM,Organic,Growth Pro,5781.55,16.41,5,20121.84
+TXN-1132,2025-09-22,Europe,Paid Search,Starter Cloud,2921.71,11.48,1,10255.16
+TXN-1133,2025-09-24,North America,Paid Search,Starter Cloud,1871.68,6.13,1,8326.74
+TXN-1134,2025-09-26,Europe,Organic,Enterprise Suite,2151.97,22.85,2,18865.61
+TXN-1135,2025-09-28,North America,Organic,Growth Pro,4232.02,24.1,4,16614.64
+TXN-1136,2025-09-30,LATAM,Outbound,Growth Pro,4234.01,4.7,5,17695.39
+TXN-1137,2025-10-02,Europe,Paid Search,Enterprise Suite,4070.63,0.21,3,26301.92
+TXN-1138,2025-10-04,APAC,Paid Search,Enterprise Suite,5535.61,9.41,1,27827.52
+TXN-1139,2025-10-06,North America,Partner,Enterprise Suite,1259.88,22.33,4,16436.57
+TXN-1140,2025-10-08,Europe,Paid Search,Starter Cloud,4635.53,23.5,3,12937.85
+TXN-1141,2025-10-10,Europe,Outbound,Growth Pro,5917.58,3.87,4,25919.2
+TXN-1142,2025-10-12,LATAM,Partner,Starter Cloud,2959.44,21.68,3,7288.4
+TXN-1143,2025-10-14,Europe,Paid Search,Growth Pro,3782.21,3.24,3,16605.36
+TXN-1144,2025-10-16,Europe,Paid Search,Starter Cloud,3371.82,10.92,2,12313.23
+TXN-1145,2025-10-18,North America,Outbound,Growth Pro,,27.96,3,15116.1
+TXN-1146,2025-10-20,North America,Partner,Starter Cloud,3841.11,5.39,7,15097.33
+TXN-1147,2025-10-22,Europe,Outbound,Enterprise Suite,5770.23,4.31,3,28757.55
+TXN-1148,2025-10-24,Europe,Organic,Growth Pro,6221.13,11.84,6,23159.34
+TXN-1149,2025-10-26,North America,Outbound,Starter Cloud,3830.47,17.35,1,14389.77
+TXN-1150,2025-10-28,APAC,Paid Search,Starter Cloud,6295.57,26.12,1,18213.35
+TXN-1151,2025-10-30,LATAM,Organic,Starter Cloud,4239.13,27.46,3,7195.95
+TXN-1152,2025-11-01,North America,Paid Search,Enterprise Suite,6129.06,1.95,3,31270.38
+TXN-1153,2025-11-03,Europe,Partner,Growth Pro,4097.37,3.86,5,18132.2
+TXN-1154,2025-11-05,North America,Organic,Enterprise Suite,4344.16,22.14,6,22211.0
+TXN-1155,2025-11-07,Europe,Paid Search,Enterprise Suite,4602.02,7.58,2,25097.06
+TXN-1156,2025-11-09,North America,Outbound,Growth Pro,7696.74,24.78,7,20509.57
+TXN-1157,2025-11-11,Europe,Organic,Growth Pro,5136.41,18.58,7,17036.18
+TXN-1158,2025-11-13,APAC,Paid Search,Starter Cloud,3422.01,3.13,4,12081.04
+TXN-1159,2025-11-15,APAC,Paid Search,Starter Cloud,5265.9,23.31,3,11957.23
+TXN-1160,2025-11-17,North America,Paid Search,Growth Pro,3801.98,4.94,1,22489.0
+TXN-1161,2025-11-19,LATAM,Outbound,Starter Cloud,3661.27,11.86,4,9370.11
+TXN-1162,2025-11-21,North America,Partner,Enterprise Suite,5199.46,15.46,0,29590.32
+TXN-1163,2025-11-23,North America,Organic,Enterprise Suite,4234.19,14.02,2,25671.69
+TXN-1164,2025-11-25,Europe,Outbound,Growth Pro,4506.43,19.21,1,18836.74
+TXN-1165,2025-11-27,North America,Outbound,Starter Cloud,4215.38,18.28,1,14359.72
+TXN-1166,2025-11-29,APAC,Organic,Enterprise Suite,4570.24,27.78,0,23433.46
+TXN-1167,2025-12-01,APAC,Outbound,Growth Pro,4667.46,27.98,3,14892.11
+TXN-1168,2025-12-03,North America,Organic,Growth Pro,2069.34,14.46,1,14794.19
+TXN-1169,2025-12-05,LATAM,Outbound,Enterprise Suite,4933.23,2.67,2,26032.89
+TXN-1170,2025-12-07,North America,Partner,Growth Pro,3119.78,20.38,3,14609.4
+TXN-1171,2025-12-09,Europe,Partner,Starter Cloud,2613.47,27.35,5,6362.46
+TXN-1172,2025-12-11,North America,Organic,Growth Pro,4135.75,8.91,3,22253.56
+TXN-1173,2025-12-13,LATAM,Outbound,Enterprise Suite,4292.38,12.91,1,22103.6
+TXN-1174,2025-12-15,North America,Organic,Starter Cloud,3437.14,11.89,1,13872.69
+TXN-1175,2025-12-17,,Organic,Enterprise Suite,5114.14,1.44,6,30089.71
+TXN-1176,2025-12-19,Europe,Organic,Starter Cloud,2723.61,18.82,3,9768.51
+TXN-1177,2025-12-21,LATAM,Partner,Enterprise Suite,3752.36,9.89,3,21079.97
+TXN-1178,2025-12-23,LATAM,Organic,Growth Pro,3556.64,22.05,4,8906.56
+TXN-1179,2025-12-25,APAC,Outbound,Growth Pro,4148.75,23.3,2,15410.17
+TXN-1180,2025-12-27,LATAM,Partner,Enterprise Suite,4506.75,22.99,5,17083.88
+TXN-1181,2025-12-29,LATAM,Organic,Starter Cloud,3091.32,11.67,5,9466.42
+TXN-1182,2025-12-31,Europe,Organic,Enterprise Suite,4996.71,9.0,2,27044.85
+TXN-1183,2026-01-02,North America,Organic,Enterprise Suite,4269.3,20.97,6,24042.21
+TXN-1184,2026-01-04,APAC,Paid Search,Enterprise Suite,2118.86,22.44,1,15519.34
+TXN-1185,2026-01-06,Europe,Outbound,Growth Pro,2045.55,13.76,5,9832.82
+TXN-1186,2026-01-08,North America,Organic,Starter Cloud,4186.45,25.0,4,12029.46
+TXN-1187,2026-01-10,North America,Outbound,Starter Cloud,3956.94,4.03,3,15430.73
+TXN-1188,2026-01-12,APAC,Organic,Enterprise Suite,4086.24,24.61,2,20000.48
+TXN-1189,2026-01-14,North America,Outbound,Growth Pro,4169.22,2.69,3,20936.49
+TXN-1190,2026-01-16,LATAM,Outbound,Enterprise Suite,4448.12,4.3,6,26159.65
+TXN-1191,2026-01-18,North America,Partner,Growth Pro,5242.41,14.95,3,22083.2
+TXN-1192,2026-01-20,North America,Partner,Starter Cloud,2977.78,1.89,1,15426.88
+TXN-1193,2026-01-22,APAC,Outbound,Growth Pro,2910.83,1.48,1,17297.79
+TXN-1194,2026-01-24,North America,Organic,Growth Pro,2997.34,0.01,3,20306.22
+TXN-1195,2026-01-26,North America,Organic,Growth Pro,4517.81,12.22,0,20593.45
+TXN-1196,2026-01-28,Europe,Organic,Starter Cloud,5569.44,21.69,3,12219.95
+TXN-1197,2026-01-30,APAC,Paid Search,Growth Pro,3725.53,0.98,0,18429.62
+TXN-1198,2026-02-01,North America,Partner,Enterprise Suite,1448.13,18.26,3,18519.58
+TXN-1199,2026-02-03,North America,Paid Search,Growth Pro,2325.61,23.05,3,11378.66
+TXN-1200,2026-02-05,APAC,Outbound,Enterprise Suite,3283.66,4.7,3,21915.38
+TXN-1201,2026-02-07,LATAM,Organic,Enterprise Suite,3586.5,4.11,2,21256.16
+TXN-1202,2026-02-09,Europe,Partner,Enterprise Suite,3750.77,24.1,7,21184.83
+TXN-1203,2026-02-11,North America,Organic,Growth Pro,4242.44,23.05,2,18362.18
+TXN-1204,2026-02-13,North America,Organic,Growth Pro,3857.08,15.09,2,18831.67
+TXN-1205,2026-02-15,North America,Partner,Enterprise Suite,5354.27,22.94,5,26138.03
+TXN-1206,2026-02-17,North America,Outbound,Growth Pro,3456.38,2.6,1,19737.15
+TXN-1207,2026-02-19,Europe,Paid Search,Starter Cloud,3251.45,11.05,3,11381.91
+TXN-1208,2026-02-21,North America,Organic,Starter Cloud,4726.76,20.66,5,12096.93
+TXN-1209,2026-02-23,Europe,Paid Search,Growth Pro,2510.79,7.21,4,11752.53
+TXN-1210,2026-02-25,APAC,Organic,Enterprise Suite,4628.66,21.07,3,22426.49
+TXN-1211,2026-02-27,Europe,Outbound,Starter Cloud,4312.81,14.12,0,14457.3
+TXN-1212,2026-03-01,North America,Partner,Enterprise Suite,4037.81,21.01,3,24690.45
+TXN-1213,2026-03-03,APAC,Organic,Enterprise Suite,5947.1,13.01,3,28826.56
+TXN-1214,2026-03-05,APAC,Organic,Starter Cloud,3515.57,10.3,5,12064.12
+TXN-1215,2026-03-07,APAC,Organic,Growth Pro,6466.33,6.14,2,22415.47
+TXN-1216,2026-03-09,North America,Outbound,Growth Pro,3952.03,5.83,2,19613.56
+TXN-1217,2026-03-11,North America,Paid Search,Growth Pro,2795.28,21.04,5,13987.15
+TXN-1218,2026-03-13,LATAM,Partner,Growth Pro,4276.91,3.33,3,20410.27
+TXN-1219,2026-03-15,North America,Paid Search,Enterprise Suite,3016.13,2.41,3,26097.41
+TXN-1220,2026-03-17,North America,Paid Search,Enterprise Suite,3373.07,4.94,0,27000.77
+TXN-1221,2026-03-19,Europe,Organic,Enterprise Suite,4636.74,4.91,2,26289.98
+TXN-1222,2026-03-21,Europe,Outbound,Enterprise Suite,4811.14,23.05,1,22987.96
+TXN-1223,2026-03-23,LATAM,Paid Search,Starter Cloud,3515.62,11.16,1,11044.11
+TXN-1224,2026-03-25,North America,Paid Search,Enterprise Suite,5286.15,27.73,2,23957.09
+TXN-1225,2026-03-27,LATAM,Partner,Growth Pro,5473.26,3.84,3,19859.73
+TXN-1226,2026-03-29,North America,Paid Search,Starter Cloud,5779.93,18.3,0,17957.27
+TXN-1227,2026-03-31,Europe,Outbound,Starter Cloud,4782.35,12.56,5,15801.9
+TXN-1228,2026-04-02,Europe,Organic,Growth Pro,5699.77,11.0,7,19923.49
+TXN-1229,2026-04-04,North America,Paid Search,Growth Pro,2131.12,24.5,2,9192.14
+TXN-1230,2026-04-06,North America,Paid Search,Starter Cloud,3850.3,27.32,4,11075.89
+TXN-1231,2026-04-08,Europe,Paid Search,Growth Pro,3246.29,24.44,4,12028.67
+TXN-1232,2026-04-10,LATAM,Organic,Starter Cloud,4331.15,5.38,2,12882.87
+TXN-1233,2026-04-12,Europe,Organic,Starter Cloud,3571.41,6.18,3,12732.68
+TXN-1234,2026-04-14,LATAM,Organic,Starter Cloud,4017.23,18.37,4,8642.59
+TXN-1235,2026-04-16,APAC,Paid Search,Enterprise Suite,6270.39,8.09,3,29599.43
+TXN-1236,2026-04-18,Europe,Paid Search,Growth Pro,4013.31,20.57,2,14243.76
+TXN-1237,2026-04-20,APAC,Paid Search,Enterprise Suite,4655.17,15.86,7,21398.64
+TXN-1238,2026-04-22,North America,Paid Search,Growth Pro,3944.5,15.43,4,18376.82
+TXN-1239,2026-04-24,North America,Paid Search,Starter Cloud,4283.28,23.2,4,11555.11
+TXN-1010,2025-01-21,North America,Partner,Growth Pro,5424.26,25.67,2,20199.64
+TXN-1020,2025-02-10,APAC,Organic,Growth Pro,4184.99,13.13,1,20505.35
+TXN-1030,2025-03-02,APAC,Organic,Enterprise Suite,4094.2,5.93,2,24735.72
